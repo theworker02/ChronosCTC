@@ -15,7 +15,7 @@
   <a href="https://crates.io/crates/ctc-cosmos"><img alt="crates.io" src="https://img.shields.io/crates/v/ctc-cosmos?style=plastic&color=149E96"/></a>
   <img alt="version" src="https://img.shields.io/badge/version-0.7.0-2EE6D6?style=plastic"/>
   <img alt="phase" src="https://img.shields.io/badge/phase-7%20Continuum-0B1220?style=plastic"/>
-  <img alt="license" src="https://img.shields.io/badge/license-proprietary-0B1F33) that satisfy the **Deutsch consistency condition**
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-0B1F33) that satisfy the **Deutsch consistency condition**
 
 \[
 U(\rho)=\rho
@@ -216,7 +216,7 @@ python3 -m http.server --directory site 8080
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community standards |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute |
 | [`SUPPORT.md`](SUPPORT.md) | Where to get help |
-| [`LICENSE`](LICENSE) | Apache-2.0 |
+| [`LICENSE`](LICENSE) | MIT |
 | [`NOTICE`](NOTICE) | Attribution |
 
 ## Publishing
@@ -230,7 +230,7 @@ export CARGO_REGISTRY_TOKEN=ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦   # https://crates.
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+Licensed under the [MIT License](LICENSE).
 
 ```
 Copyright 2026 Cronos-CTC Systems Architecture
@@ -241,7 +241,7 @@ Copyright 2026 Cronos-CTC Systems Architecture
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
